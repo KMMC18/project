@@ -57,12 +57,21 @@ class Node{
 	   pre-order traversal
 	   Prints the value of every node preorder
 	   */
+	   /**
+	   * Performs pre-order traversal (Root → Left → Right)
+	   * @param root the root node of the tree
+	   */
 	   public void preOrderTraversal(Node root){
 		//implement in here
-		   
-	   }
+			if(root == null){
+        		return;
+			}
+			System.out.print(root.value + " ");
+			preOrderTraversal(root.left);
+			preOrderTraversal(root.right);
+				
+			}
 
-	   
 	   
 	   /*
 	   in-order traversal

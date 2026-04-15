@@ -76,10 +76,19 @@ class Node{
 	   /*
 	   in-order traversal
 	   */
+	   /**
+       * Performs in-order traversal (Left → Root → Right)
+       * @param root the root node of the tree
+       */
 	   public void inOrderTraversal(Node root){
 	      //implement in here
+		  	if(root == null){
+        		return;
+			}
+			inOrderTraversal(root.left);
+			System.out.print(root.value + " ");
+			inOrderTraversal(root.right);
 	   }
-	   
 	   
 	   
 	   /*

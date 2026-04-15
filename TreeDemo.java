@@ -116,9 +116,24 @@ class Node{
 	   a method to find the node in the tree
 	   with a specific value
 	   */
+	   /**
+       * Searches for a key in the BST
+       * @param root the root node
+       * @param key the value to research
+       * @return true if found, false otherwise
+       */
 	   public boolean find(Node root, int key){
 		 //implement in here
-		  
+		 	if(root == null){
+        		return false;
+			}
+			if(key == root.value){
+				return true;
+			}else if(key < root.value){
+				return find(root.left, key);
+			}else{
+				return find(root.right, key);
+			}  
 	   }
 	   
 	   

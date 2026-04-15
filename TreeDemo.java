@@ -165,8 +165,20 @@ class Node{
 	   a method to find the node in the tree
 	   with a largest key
 	   */
+	   /**
+       * Finds the largest value in the BST
+       * @param root the root node
+       * @return the maximum value
+       */
 	   public int getMax(Node root){
          //implement in here
+		 	if(root == null){
+        		throw new IllegalArgumentException("The tree is empty");
+			}
+			while(root.right != null){
+				root = root.right;
+			}
+			return root.value;
 	   }
 	   
 	   

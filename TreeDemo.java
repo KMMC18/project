@@ -142,8 +142,20 @@ class Node{
 	   a method to find the node in the tree
 	   with a smallest key
 	   */
+	   /**
+       * Finds the smallest value in the BST
+       * @param root the root node
+       * @return the minimum value
+       */
 	   public int getMin(Node root){
          //implement in here
+		 	if(root == null){
+        		throw new IllegalArgumentException("The tree is empty");
+			}
+			while(root.left != null){
+				root = root.left;
+			}
+			return root.value;
 	      
 	   }
 	  

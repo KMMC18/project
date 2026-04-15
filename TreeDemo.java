@@ -94,9 +94,19 @@ class Node{
 	   /*
 	   post-order traversal
 	   */
+	   /**
+       * Performs post-order traversal (Left → Right → Root)
+       * @param root the root node of the tree
+       */
 	  
 	   public void postOrderTraversal(Node root){
          //implement in here
+		 	if(root == null){
+        		return;
+			}
+			postOrderTraversal(root.left);
+			postOrderTraversal(root.right);
+			System.out.print(root.value + " ");
 		   
 	   }
 	   
